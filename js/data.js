@@ -103,7 +103,6 @@ const PORTFOLIO_DATA = {
       items: [
         'Watchdog supervision', 'CRC integrity checks', 'Fault handling & safe states',
         'Dual-bank OTA with rollback', 'MISRA C',
-        'AUTOSAR / ISO 26262 / ASPICE (training)',
       ],
     },
     {
