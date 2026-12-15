@@ -306,7 +306,7 @@ const PORTFOLIO_DATA = {
       date: '2024',
       status: 'completed',
       description:
-        'AUTOSAR Classic layered architecture, ISO 26262 safety lifecycle, ASPICE and the V-model.',
+        'AUTOSAR Classic layered architecture (self-study).',
     },
     {
       title: 'ISTQB Certified Tester Foundation Level (CTFL)',
