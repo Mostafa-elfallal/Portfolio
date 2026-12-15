@@ -9,8 +9,9 @@ const PORTFOLIO_DATA = {
   // HERO TYPED STRINGS
   // =============================================
   typedStrings: [
-    'Yocto BSPs',
-    'Linux kernel drivers',
+    'Safety-critical firmware',
+    'Device drivers',
+    'Embedded Linux software',
     'Embedded C/C++',
   ],
 
@@ -18,16 +19,17 @@ const PORTFOLIO_DATA = {
   // TICKER ITEMS (moving horizontal bar)
   // =============================================
   tickerItems: [
+    'C / C++',
+    'MISRA C',
+    'ARM Cortex-A / R / M',
+    'FreeRTOS',
+    'CAN / CAN-FD',
+    'I2C / SPI / UART',
     'Yocto',
     'Linux Kernel',
     'Device Tree',
     'U-Boot',
     'Buildroot',
-    'C / C++',
-    'CAN / CAN-FD',
-    'I2C / SPI / UART',
-    'FreeRTOS',
-    'ARM Cortex-A / Cortex-M',
     'CMake',
     'Docker',
   ],
@@ -58,6 +60,34 @@ const PORTFOLIO_DATA = {
   // =============================================
   skills: [
     {
+      category: 'Firmware & Hardware',
+      subtitle: 'MCUs, peripherals and interfaces',
+      color: 'primary',
+      items: [
+        'ARM Cortex-A8 (TI AM335x)', 'TI AM2432 (Cortex-R5F, Cortex-M4F)', 'ARM Cortex-M (STM32, NXP)', 'ESP32', 'AVR',
+        'Time-triggered scheduling', 'FreeRTOS', 'Board bring-up', 'CAN / CAN-FD', 'SPI / I2C / UART',
+        'Ethernet / TCP/IP', 'WebSockets', 'TLS', 'OCPP',
+      ],
+    },
+    {
+      category: 'Safety & Reliability',
+      subtitle: 'Fault handling and safe updates',
+      color: 'rose',
+      items: [
+        'Watchdog supervision', 'CRC integrity checks', 'Fault handling & safe states',
+        'Dual-bank OTA with rollback', 'MISRA C',
+      ],
+    },
+    {
+      category: 'Languages & Build',
+      subtitle: 'Languages and toolchains',
+      color: 'amber',
+      items: [
+        'C', 'C++ (14/17)', 'Python', 'Bash',
+        'CMake', 'GNU Make', 'GCC cross-toolchains', 'Docker',
+      ],
+    },
+    {
       category: 'Embedded Linux',
       subtitle: 'Build systems, boot and board support',
       color: 'primary',
@@ -75,34 +105,6 @@ const PORTFOLIO_DATA = {
         'Out-of-tree kernel modules', 'Character / misc devices',
         'IIO subsystem', 'I2C client drivers', 'ioctl',
         'POSIX threads', 'Sockets & IPC', 'D-Bus', 'Daemons',
-      ],
-    },
-    {
-      category: 'Languages & Build',
-      subtitle: 'Languages and toolchains',
-      color: 'amber',
-      items: [
-        'C', 'C++ (14/17)', 'Python', 'Bash',
-        'CMake', 'GNU Make', 'GCC cross-toolchains', 'Docker',
-      ],
-    },
-    {
-      category: 'Firmware & Hardware',
-      subtitle: 'MCUs, peripherals and interfaces',
-      color: 'primary',
-      items: [
-        'ARM Cortex-A8 (TI AM335x)', 'TI AM2432 (Cortex-R5F, Cortex-M4F)', 'ARM Cortex-M (STM32, NXP)', 'ESP32', 'AVR',
-        'Time-triggered scheduling', 'FreeRTOS', 'Board bring-up', 'CAN / CAN-FD', 'SPI / I2C / UART',
-        'Ethernet / TCP/IP', 'WebSockets', 'TLS', 'OCPP',
-      ],
-    },
-    {
-      category: 'Safety & Reliability',
-      subtitle: 'Fault handling and safe updates',
-      color: 'rose',
-      items: [
-        'Watchdog supervision', 'CRC integrity checks', 'Fault handling & safe states',
-        'Dual-bank OTA with rollback', 'MISRA C',
       ],
     },
     {

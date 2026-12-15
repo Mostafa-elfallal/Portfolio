@@ -1,6 +1,6 @@
 # Portfolio
 
-Source for [mostafa-elfallal.github.io/Portfolio](https://mostafa-elfallal.github.io/Portfolio/), the personal site of Mostafa ElFallal, Embedded Linux Engineer based in Cairo.
+Source for [mostafa-elfallal.github.io/Portfolio](https://mostafa-elfallal.github.io/Portfolio/), the personal site of Mostafa ElFallal, Embedded Software Engineer based in Cairo.
 
 The site is static HTML, CSS and JavaScript with no build step. GitHub Pages serves it from the `main` branch.
 
