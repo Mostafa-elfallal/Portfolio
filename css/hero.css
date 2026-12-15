@@ -209,31 +209,6 @@
   font-weight: 600;
 }
 
-/* ---- Vertical scroll indicator ---- */
-.hero-scroll {
-  position: absolute;
-  right: var(--space-8);
-  bottom: var(--space-12);
-  writing-mode: vertical-rl;
-  text-orientation: mixed;
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  font-size: var(--text-xs);
-  font-weight: 600;
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-  color: var(--color-text-dim);
-  animation: fade-in 1s ease 1.5s both;
-}
-
-.hero-scroll-line {
-  width: 1px;
-  height: 60px;
-  background: linear-gradient(to bottom, var(--color-lime), transparent);
-  animation: line-grow 1.5s ease both;
-}
-
 /* ============================================
    RESPONSIVE HERO
    ============================================ */
@@ -246,7 +221,6 @@
   }
 
   .hero-cta-col { align-items: flex-start; }
-  .hero-scroll { display: none; }
 }
 
 @media (max-width: 640px) {

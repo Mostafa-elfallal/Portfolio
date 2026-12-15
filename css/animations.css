@@ -26,11 +26,6 @@
   100% { transform: translateX(-50%); }
 }
 
-@keyframes line-grow {
-  from { height: 0; opacity: 0; }
-  to   { height: 60px; opacity: 1; }
-}
-
 @keyframes float-soft {
   0%, 100% { transform: translateY(0); }
   50%       { transform: translateY(-8px); }
