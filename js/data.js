@@ -129,11 +129,21 @@ const PORTFOLIO_DATA = {
       location: 'Cairo, Egypt',
       bullets: [
         'Develop C firmware for a safety-critical product on the TI AM2432 (Arm Cortex-R5F and Cortex-M4F) built on a time-triggered architecture: task schedule design, timing budgets per task and timing checks on the critical paths.',
-        'Write parts of the communication protocol handling in C++ alongside the C firmware.',
+        'Write the C++ part of the firmware, which handles the JAUS communication protocol, alongside the C code.',
         'Brought up new boards with the hardware team (clocks, startup code, first drivers) from schematics, datasheets and the TRM.',
         'Write and maintain CAN, SPI, I2C, UART, ADC, timer and DMA drivers behind a hardware abstraction layer.',
         'Implement safety mechanisms: watchdog supervision, CRC checks on flash and configuration data, fault logging, a degraded mode and a defined safe state.',
-        'Write MISRA C code checked with Cppcheck, built with CMake and Docker in a GitHub Actions CI pipeline; debug integration issues with scope, logic analyzer and JTAG/SWD + GDB.',
+        'Write C code checked with Cppcheck, built with CMake and Docker in a GitHub Actions CI pipeline; debug integration issues with scope, logic analyzer and JTAG/SWD + GDB.',
+      ],
+    },
+    {
+      title: 'Embedded Software Engineer (Part-time)',
+      company: 'LVJSoft',
+      date: 'Jun 2026 — Present',
+      location: 'Remote',
+      bullets: [
+        'Write BLE firmware for the ESP32 in ESP-IDF, including the device\'s GATT services and characteristics.',
+        'Built a Python/Qt5 desktop tool that simulates the BLE devices, so the software that talks to them can be developed and tested without the hardware.',
       ],
     },
     {
@@ -147,6 +157,15 @@ const PORTFOLIO_DATA = {
         'Implemented the OCPP 1.6J / 2.0.1 client to the central management system (JSON over WebSockets), covering message handling, state transitions and reconnection.',
         'Tested SPI, I2C, UART and Ethernet links on the target, and debugged driver-level issues with dmesg, strace and GDB.',
         'Wrote GoogleTest/GoogleMock unit tests run in Jenkins CI, with CMake and Docker builds, plus Python log-analysis scripts that helped find protocol-handling bugs faster.',
+      ],
+    },
+    {
+      title: 'Military Service',
+      company: 'Egyptian Armed Forces',
+      date: 'May 2023 — May 2025',
+      location: 'Egypt',
+      bullets: [
+        'Completed military service.',
       ],
     },
     {
@@ -202,22 +221,6 @@ const PORTFOLIO_DATA = {
       featured: true,
       github: 'https://github.com/Mostafa-elfallal/aesdAssignments',
       date: '2025 – 2026',
-    },
-    {
-      id: 'scara-robot',
-      title: 'SCARA Robot Arm',
-      description:
-        'A multi-axis SCARA arm with an ESP32 motion controller that talks to the motor drivers over CAN.',
-      highlights: [
-        'ESP32 motion controller with CAN communication to the axis drivers',
-        'NEMA 34 closed-loop steppers with Leadshine drivers',
-      ],
-      tags: ['ESP32', 'C++', 'CAN', 'Motion Control'],
-      tagColor: 'violet',
-      category: 'firmware',
-      featured: false,
-      github: '',
-      date: 'Ongoing',
     },
     {
       id: 'audio-player',
